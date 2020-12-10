@@ -1,8 +1,8 @@
 ### Create a New Project
 
 ```
-mkdocs new myproject
-cd myproject
+    mkdocs new myproject
+    cd myproject
 ```
 
 ### Migrating Github Wiki to New Project
